@@ -1,0 +1,19 @@
+{
+  "name": "JFT Kanji 448 Master",
+  "short_name": "JFT Kanji 448",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1020",
+  "theme_color": "#101426",
+  "description": "JFT-Basic Kanji 448 Sinhala learning and practice",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
